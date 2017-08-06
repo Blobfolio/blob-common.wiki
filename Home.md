@@ -11,13 +11,13 @@ To improve performance at scale, data like templates, lists, settings, etc., are
 ## [DOM Helpers](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers)
 This class contains DOM-traversal helpers. This is largely focused around making certain `\DOMDocument` and `\DOMXPath` tasks easier, but some functionality is independent of those extensions.
 
-## [Files and Paths](https://github.com/Blobfolio/blob-common/blob/master/docs/FILE.md)
+## [Files and Paths](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths)
 `\blobfolio\common\file`  
 `\blobfolio\common\ref\file`  
 
 This class contains functions to help with filesystem tasks and path manipulation.
 
-## [Formatting](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths)
+## [Formatting](https://github.com/Blobfolio/blob-common/blob/master/docs/FORMAT.md)
 `\blobfolio\common\format`  
 `\blobfolio\common\ref\format`  
 
