@@ -10,9 +10,9 @@ Get an array of nodes containing one or more specified classes.
 #### Arguments
 | Type | Description | Notes | Default |
 | ---- | ---- | ----- | ------- |
-| *DOMDocument\|DOMElement* | Parent object. | | |
-| *array* | Class(es). | | |
-| *bool* | Match all. | If `TRUE`, only nodes with _every_ passed class will be returned. Otherwise nodes matching any class will be returned. | `FALSE` |
+| `DOMDocument`, `DOMElement` | Parent object. | | |
+| `array` | Class(es). | | |
+| *`bool`* | Match all. | If `TRUE`, only nodes with _every_ passed class will be returned. Otherwise nodes matching any class will be returned. | `FALSE` |
 
 #### Returns
 
@@ -33,7 +33,7 @@ Generate a `\DOMDocument` object from a string containing SVG code. This perform
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *string* | SVG code. |
+| `string` | SVG code. |
 
 #### Returns
 
@@ -55,7 +55,7 @@ This is a handy little parser that will take CSS rules (e.g. from `<style>` tags
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *string* | Style code. |
+| `string` | Style code. |
 
 #### Returns
 
@@ -64,17 +64,17 @@ Returns an array containing the parsed styles.
 #### Example
 
 ```php
-//from a .css file
+// From a .css file.
 $css = @file_get_contents('css/styles.css');
-//or something like...
+// Or something like...
 $css = $dom->getElementsByTagName('style')->item(0)->nodeValue;
 
-//then parse
+// Then parse.
 $foo = \blobfolio\common\dom::parse_css($css);
 
 /*
 Array(
-    //example of a regular old rule
+    // Example of a regular old rule.
     0 => Array(
         [@] => FALSE
         [nested] => FALSE
@@ -89,7 +89,7 @@ Array(
         )
         [raw] => .blobfolio-about-logo svg{transition:color .3s ease;display:block;width:100%;height:auto;}
     ),
-    //example @ rule with regular definitions
+    // Example @ rule with regular definitions.
     1 => Array(
         [@] => font-face
         [nested] => FALSE
@@ -104,7 +104,7 @@ Array(
         )
         [raw] => @font-face{font-family:"TotallyRealFont";src:url ("../font/3197DB_0_0.woff2") format ("woff2"), url ("../font/3197DB_0_0.woff") format ("woff"), url ("../font/3197DB_0_0.ttf") format ("truetype");font-weight:700;font-style:normal;}
     ),
-    //example @ rule without any {...} block
+    // Example @ rule without any {...} block.
     2 => Array(
         [@] => import
         [nested] => FALSE
@@ -114,7 +114,7 @@ Array(
         )
         [raw] => @import url (https://fonts.googleapis.com/css?family=Open+Sans);
     ),
-    //example nested @ rule
+    // Example nested @ rule.
     3 => Array(
         [@] => media
         [nested] => TRUE
@@ -147,8 +147,8 @@ Remove a namespace and any corresponding tags from a `\DOMDocument` object.
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *DOMDocument* | DOM object. |
-| *string* | Namespace. |
+| `DOMDocument` | DOM object. |
+| `string` | Namespace. |
 
 #### Returns
 
@@ -169,7 +169,7 @@ Remove a `\DOMElement` or `\DOMNode`.
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *DOMElement\|DOMNode* | Node object. |
+| `DOMElement`, `DOMNode` | Node object. |
 
 #### Returns
 
@@ -193,7 +193,7 @@ Remove one or more nodes.
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *DOMNodeList* | Nodes object. |
+| `DOMNodeList` | Nodes object. |
 
 #### Returns
 
@@ -215,7 +215,7 @@ Extract the SVG code from a DOMDocument object (presumably one created with `dom
 #### Arguments
 | Type | Description |
 | ---- | ---- |
-| *DOMDocument* | DOM object. |
+| `DOMDocument` | DOM object. |
 
 #### Returns
 
