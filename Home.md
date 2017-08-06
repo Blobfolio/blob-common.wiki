@@ -5,8 +5,7 @@ Several classes can be found within the `\blobfolio\common` namespace. Each clas
 
 To improve performance at scale, data like templates, lists, settings, etc., are hardcoded as public constants under this class. These properties can be accessed independently if desired, but for the most part are intended for internal use by the various blob-common functions.
 
-## [DOM Helpers](https://github.com/Blobfolio/blob-common/blob/master/docs/DOM.md)
-`\blobfolio\common\dom`  
+## [DOM Helpers](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers`  
 
 This class contains DOM-traversal helpers. This is largely focused around making certain `\DOMDocument` and `\DOMXPath` tasks easier, but some functionality is independent of those extensions.
 
