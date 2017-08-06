@@ -5,7 +5,7 @@ This class contains DOM-traversal helpers. This is largely focused around making
 Get an array of nodes containing one or more specified classes.
 
 #### Arguments
-| Type | Name | Notes | Default |
+| Type | Description | Notes | Default |
 | ---- | ---- | ----- | ------- |
 | *DOMDocument\|DOMElement* | Parent object. | | |
 | *array* | Class(es). | | |
@@ -28,7 +28,7 @@ $foo = \blobfolio\common\dom::get_nodes_by_class($dom, 'apples');
 Generate a `\DOMDocument` object from a string containing SVG code. This performs some initial setup optimized for SVG content.
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *string* | SVG code. |
 
@@ -50,7 +50,7 @@ $dom = \blobfolio\common\dom::load_svg($svg);
 This is a handy little parser that will take CSS rules (e.g. from `<style>` tags or a `.css` file) and hand it back to you in an easily parsable array format.
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *string* | Style code. |
 
@@ -142,7 +142,7 @@ Array(
 Remove a namespace and any corresponding tags from a `\DOMDocument` object.
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *DOMDocument* | DOM object. |
 | *string* | Namespace. |
@@ -164,7 +164,7 @@ Returns `TRUE` or `FALSE`
 Remove a `\DOMElement` or `\DOMNode`.
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *DOMElement\|DOMNode* | Node object. |
 
@@ -188,7 +188,7 @@ while($styles->length > 1){
 Remove one or more nodes.
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *DOMNodeList* | Nodes object. |
 
@@ -210,7 +210,7 @@ $styles = $dom->getElementsByTagName('style');
 Extract the SVG code from a DOMDocument object (presumably one created with `dom::load_svg()`).
 
 #### Arguments
-| Type | Name |
+| Type | Description |
 | ---- | ---- |
 | *DOMDocument* | DOM object. |
 
