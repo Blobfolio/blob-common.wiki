@@ -23,6 +23,11 @@ This class contains functions to help with filesystem tasks and path manipulatio
 
 This class contains functions to help (re)format data.
 
+## [General Data Helpers](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers)
+`\blobfolio\common\data`
+
+This class contains miscellaneous functionality, mostly related to data manipulation.
+
 ## [Images](https://github.com/Blobfolio/blob-common/wiki/Images)
 `\blobfolio\common\image`
 
@@ -50,8 +55,3 @@ This class contains functionality for validating and sanitizing various types of
 `\blobfolio\common\ref\cast`
 
 This class contains robust type-conversion functionality. These methods are less performant than native operations like `$foo = (int) $foo`, but are more intelligent and less likely to explode when passed wacky values.
-
-## [Other](https://github.com/Blobfolio/blob-common/blob/master/docs/DATA.md)
-`\blobfolio\common\data`
-
-This class contains miscellaneous functionality, mostly related to data manipulation.
