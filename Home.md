@@ -1,6 +1,3 @@
-**Work in Progress**  
-This WIKI is still being fleshed out. In the meantime, please refer to the documentation [here](https://github.com/Blobfolio/blob-common/blob/master/README.md).
-
 Several classes can be found within the `\blobfolio\common` namespace. Each class represents a (hopefully) logical grouping by functionality. Some functions are available in both by-value and by-reference versions. In such cases, the namespace `\blobfolio\common\ref` is used instead.
 
 ## [Constants](https://github.com/Blobfolio/blob-common/wiki/Constants)
