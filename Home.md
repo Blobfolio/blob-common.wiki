@@ -39,7 +39,7 @@ This class is an alias for `\blobfolio\mimes\mimes`. For more information, refer
 
 This class contains various multi-byte versions of native PHP functions. This is largely focused on extending and improving functionality provided by the `mbstring` extension.
 
-## [Sanitizing and Validation](https://github.com/Blobfolio/blob-common/blob/master/docs/SANITIZE.md)
+## [Sanitizing and Validation](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation)
 `\blobfolio\common\sanitize`  
 `\blobfolio\common\ref\sanitize`
 
