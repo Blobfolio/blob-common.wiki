@@ -33,7 +33,7 @@ This class contains various SVG and WebP helpers.
 
 This class is an alias for `\blobfolio\mimes\mimes`. For more information, refer to the [blob-mimes](https://github.com/Blobfolio/blob-mimes) project.
 
-## [Multi-Byte Wrappers](https://github.com/Blobfolio/blob-common/blob/master/docs/MB.md)
+## [Multi-Byte Wrappers](https://github.com/Blobfolio/blob-common/wiki/Multi-Byte-Wrappers)
 `\blobfolio\common\mb`  
 `\blobfolio\common\ref\mb`
 
