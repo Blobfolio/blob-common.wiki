@@ -45,7 +45,7 @@ This class contains various multi-byte versions of native PHP functions. This is
 
 This class contains functionality for validating and sanitizing various types of data such as email addresses, credit card numbers, phone numbers, etc.
 
-## [Typecasting](https://github.com/Blobfolio/blob-common/blob/master/docs/CAST.md)
+## [Typecasting](https://github.com/Blobfolio/blob-common/wiki/Typecasting)
 `\blobfolio\common\cast`  
 `\blobfolio\common\ref\cast`
 
