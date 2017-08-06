@@ -17,7 +17,7 @@ This class contains DOM-traversal helpers. This is largely focused around making
 
 This class contains functions to help with filesystem tasks and path manipulation.
 
-## [Formatting](https://github.com/Blobfolio/blob-common/blob/master/docs/FORMAT.md)
+## [Formatting](https://github.com/Blobfolio/blob-common/wiki/Formatting)
 `\blobfolio\common\format`  
 `\blobfolio\common\ref\format`  
 
