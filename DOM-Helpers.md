@@ -1,5 +1,8 @@
 This class contains DOM-traversal helpers. This is largely focused around making certain \DOMDocument and \DOMXPath tasks easier, but some functionality is independent of those extensions.
 
+**Use:**  
+`blobfolio\common\dom`
+
 ## get_nodes_by_class()
 
 Get an array of nodes containing one or more specified classes.
