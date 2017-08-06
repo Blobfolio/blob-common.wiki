@@ -23,7 +23,7 @@ This class contains functions to help with filesystem tasks and path manipulatio
 
 This class contains functions to help (re)format data.
 
-## [Images](https://github.com/Blobfolio/blob-common/blob/master/docs/IMAGE.md)
+## [Images](https://github.com/Blobfolio/blob-common/wiki/Images)
 `\blobfolio\common\image`
 
 This class contains various SVG and WebP helpers.
