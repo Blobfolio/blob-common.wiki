@@ -1,6 +1,9 @@
+**Work in Progress**  
+This WIKI is still being fleshed out. In the meantime, please refer to the documentation [here](https://github.com/Blobfolio/blob-common/blob/master/README.md).
+
 Several classes can be found within the `\blobfolio\common` namespace. Each class represents a (hopefully) logical grouping by functionality. Some functions are available in both by-value and by-reference versions. In such cases, the namespace `\blobfolio\common\ref` is used instead.
 
-## [Constants](https://github.com/Blobfolio/blob-common/blob/master/docs/CONSTANTS.md)
+## [Constants](https://github.com/Blobfolio/blob-common/wiki/Constants)
 `\blobfolio\common\constants`  
 
 To improve performance at scale, data like templates, lists, settings, etc., are hardcoded as public constants under this class. These properties can be accessed independently if desired, but for the most part are intended for internal use by the various blob-common functions.
@@ -14,7 +17,7 @@ This class contains DOM-traversal helpers. This is largely focused around making
 
 This class contains functions to help with filesystem tasks and path manipulation.
 
-## [Formatting](https://github.com/Blobfolio/blob-common/blob/master/docs/FORMAT.md)
+## [Formatting](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths)
 `\blobfolio\common\format`  
 `\blobfolio\common\ref\format`  
 
