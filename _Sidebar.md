@@ -68,6 +68,7 @@
  * [::array_map_recursive()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#array_map_recursive)
  * [::array_otherize()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#array_otherize)
  * [::array_pop()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#array_pop)
+ * [::array_pop_rand()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#array_pop_rand)
  * [::array_pop_top()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#array_pop_top)
  * [::cc_exp_months()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#cc_exp_months)
  * [::cc_exp_years()](https://github.com/Blobfolio/blob-common/wiki/General-Data-Helpers#cc_exp_years)
