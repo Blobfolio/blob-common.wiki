@@ -167,7 +167,7 @@ Returns the last value in the array, or `FALSE` if the array is empty.
 
 ```php
 $arr = array('apples','bananas','carrots');
-$last = blobfolio\common\data::array_top($arr);
+$last = blobfolio\common\data::array_pop($arr);
 echo $last; // carrots
 ```
 
@@ -189,8 +189,8 @@ Returns a random value from the array, or `FALSE` if the array is empty.
 
 ```php
 $arr = array('apples','bananas','carrots');
-echo blobfolio\common\data::array_top($arr); // apples
-echo blobfolio\common\data::array_top($arr); // carrots
+echo blobfolio\common\data::array_pop_rand($arr); // apples
+echo blobfolio\common\data::array_pop_rand($arr); // carrots
 ```
 
 
@@ -211,7 +211,7 @@ Returns the first value in the array, or `FALSE` if the array is empty.
 
 ```php
 $arr = array('apples','bananas','carrots');
-$first = blobfolio\common\data::array_top_pop($arr);
+$first = blobfolio\common\data::array_pop_top($arr);
 echo $first; // apples
 ```
 
