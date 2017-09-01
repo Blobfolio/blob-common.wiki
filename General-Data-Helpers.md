@@ -172,6 +172,27 @@ echo $last; // carrots
 ```
 
 
+## array_pop_rand()
+
+Return a random value from the array. This works for both associative or sequential arrays.
+
+#### Arguments
+| Type | Description | Notes |
+| ---- | ---- | ---- |
+| `array` | Array. | By reference. |
+
+#### Returns
+
+Returns a random value from the array, or `FALSE` if the array is empty.
+
+#### Example
+
+```php
+$arr = array('apples','bananas','carrots');
+echo blobfolio\common\data::array_top($arr); // apples
+echo blobfolio\common\data::array_top($arr); // carrots
+```
+
 
 ## array_pop_top()
 
