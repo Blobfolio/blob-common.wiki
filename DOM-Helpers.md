@@ -25,6 +25,32 @@ $foo = \blobfolio\common\dom::get_nodes_by_class($dom, 'apples');
 ```
 
 
+## innerhtml()
+
+Return the innerHTML of a DOMNode.
+
+#### Arguments
+| Type | Description | Notes | Default |
+| ---- | ---- | ----- | ------- |
+| `DOMNode`, `DOMElement` | The node. | | |
+| *`bool`* | XML. | Use `saveXML()` instead of `saveHTML()` method. | `FALSE` |
+| *`int`* | Flags. | Extra flags to pass if in XML mode. | `NULL` |
+
+#### Returns
+
+Returns a string containing representing the innerHTML of the passed element.
+
+#### Example
+
+```php
+$dom = new \DOMDocument();
+$dom->loadHTML('<div><span>Hello World!</span></div>');
+$div = $dom->getElementsByTagName('div')->item(0);
+echo \blobfolio\common\dom::innerhtml($div);
+// <span>Hello World!</span>
+```
+
+
 
 ## load_svg()
 
