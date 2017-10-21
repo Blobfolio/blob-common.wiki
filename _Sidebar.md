@@ -10,6 +10,7 @@
 **Dom Helpers**
 
  * [::get_nodes_by_class()](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers#get_nodes_by_class)
+ * [::innerhtml()](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers#innerhtml)
  * [::load_svg()](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers#load_svg)
  * [::parse_css()](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers#parse_css)
  * [::remove_namespace()](https://github.com/Blobfolio/blob-common/wiki/DOM-Helpers#remove_namespace)
