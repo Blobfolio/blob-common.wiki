@@ -6,6 +6,7 @@
  * [::PRIVINCES](https://github.com/Blobfolio/blob-common/wiki/Constants#provinces)
  * [::REGIONS](https://github.com/Blobfolio/blob-common/wiki/Constants#regions)
  * [::STATES](https://github.com/Blobfolio/blob-common/wiki/Constants#states)
+ * [::STATES_AU](https://github.com/Blobfolio/blob-common/wiki/Constants#states_au)
 
 **Dom Helpers**
 
@@ -116,6 +117,7 @@
 **Sanitizing and Validation**
  * [::accents()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#accents)
  * [::attribute_value()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#attribute_value)
+ * [::au_state()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#au_state)
  * [::cc()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#cc)
  * [::control_characters()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#control_characters)
  * [::country()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#country)
