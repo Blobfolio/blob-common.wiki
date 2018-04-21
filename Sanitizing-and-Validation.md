@@ -59,6 +59,31 @@ $foo = \blobfolio\common\sanitize::attribute_value('&nbsp;Björk"&quot; '); // B
 ```
 
 
+## au_state()
+
+Sanitize an Australian state's 2/3-digit abbreviation. If the full name of a state or territory is passed, the abbreviation is returned.
+
+#### Arguments
+| Type | Description | Notes |
+| ---- | ---- | ---- |
+| `string`, `array` | State/Territory. | If an array is passed, each value will be processed recursively. |
+
+#### Returns
+
+Returns a valid 2/3-digit abbreviation or `""` by value, otherwise `TRUE`.
+
+#### Example
+
+```php
+// By value.
+$foo = \blobfolio\common\sanitize::au_state('new south wales'); // NSW
+$foo = \blobfolio\common\sanitize::au_state('QLD'); // QLD
+
+// By reference.
+\blobfolio\common\ref\sanitize::au_state($foo);
+```
+
+
 
 ## cc()
 
