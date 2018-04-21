@@ -118,6 +118,7 @@
  * [::accents()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#accents)
  * [::attribute_value()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#attribute_value)
  * [::au_state()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#au_state)
+ * [::ca_postal_code()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#ca_postal_code)
  * [::cc()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#cc)
  * [::control_characters()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#control_characters)
  * [::country()](https://github.com/Blobfolio/blob-common/wiki/Sanitizing-and-Validation#country)
