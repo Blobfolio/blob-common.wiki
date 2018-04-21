@@ -72,6 +72,19 @@ array(
 ```
 
 
+### STATES_AU
+
+An array of Australian states and territories.
+
+```php
+array(
+    'NSW'=>'New South Wales',
+    'QLD'=>'Queensland',
+    ...
+);
+```
+
+
 ## Other
 
 Beyond spacetime, the following constants might prove useful.
