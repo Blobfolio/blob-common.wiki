@@ -87,7 +87,7 @@ Works exactly like `array_search()` but is case-insensitive.
 | ---- | ---- | ---- |
 | `string` | Needle. | |
 | `array` | Haystack. | |
-| *`bool`* | Strict. | `FALSE` |
+| *`bool`* | Strict. | `TRUE` |
 
 #### Returns
 
@@ -300,7 +300,7 @@ Works exactly like `in_array()` but is case-insensitive.
 | ---- | ---- | ---- |
 | `string` | Needle. | |
 | `array` | Haystack. | |
-| *`bool`* | Strict. | `FALSE` |
+| *`bool`* | Strict. | `TRUE` |
 
 #### Returns
 
