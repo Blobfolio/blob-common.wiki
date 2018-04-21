@@ -85,6 +85,33 @@ $foo = \blobfolio\common\sanitize::au_state('QLD'); // QLD
 
 
 
+## ca_postal_code()
+
+Ensure a CA postal code matches the `A1A 1A1` format.
+
+Note: this does not check whether the code has actually been assigned..
+
+#### Arguments
+| Type | Description | Notes |
+| ---- | ---- | ---- |
+| `string`, `array` | Postal code. | If an array is passed, each value will be processed recursively. |
+
+#### Returns
+
+Returns a formatted postal code or `""` by value, otherwise `TRUE`.
+
+#### Example
+
+```php
+// By value.
+$foo = \blobfolio\common\sanitize::ca_postal_code('l3y-6b1'); // L3Y 6B1
+
+// By reference.
+\blobfolio\common\ref\sanitize::ca_postal_code($foo);
+```
+
+
+
 ## cc()
 
 Validate a credit card number, short of going so far as to check with the bank.
