@@ -62,7 +62,7 @@ Returns `TRUE` if the directory is empty, `FALSE` if it isn't or if the path was
 
 This function will recursively hash all files within a directory, and return a hash of that result. This can be used to e.g. detect deep content changes.
 
-Note: The file hashing component can be resource-intensive. Be careful combining a heavy algorithm with a large directory.
+Note: The file hashing component can be resource-intensive. Be careful combining heavy algorithms with large directories. See [here](https://secure.php.net/manual/en/function.hash-algos.php) for supported algorithms.
 
 #### Arguments
 | Type | Description | Default |
