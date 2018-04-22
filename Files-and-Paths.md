@@ -203,7 +203,7 @@ Returns `TRUE` if the directory was removed, `FALSE` if there was any sort of pr
 
 ## scandir()
 
-Recursively build a list of directories and/or files under a given path.
+Recursively build a list of directories and/or files under a given path. Unlike PHP's native [scandir()](https://secure.php.net/manual/en/function.scandir.php), `.` and `..` paths are never included.
 
 #### Arguments
 | Type | Description | Default |
