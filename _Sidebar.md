@@ -49,6 +49,7 @@
  * [::decode_unicode_entities()](https://github.com/Blobfolio/blob-common/wiki/Formatting#decode_unicode_entities)
  * [::excerpt()](https://github.com/Blobfolio/blob-common/wiki/Formatting#excerpt)
  * [::floor()](https://github.com/Blobfolio/blob-common/wiki/Formatting#floor)
+ * [::fraction()](https://github.com/Blobfolio/blob-common/wiki/Formatting#fraction)
  * [::inflect()](https://github.com/Blobfolio/blob-common/wiki/Formatting#inflect)
  * [::ip_to_number()](https://github.com/Blobfolio/blob-common/wiki/Formatting#ip_to_number)
  * [::ip_to_subnet()](https://github.com/Blobfolio/blob-common/wiki/Formatting#ip_to_subnet)
