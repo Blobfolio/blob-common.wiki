@@ -21,13 +21,17 @@
 
 **Files and Paths**
 
+ * [::copy()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#copy)
  * [::data_uri()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#data_uri)
  * [::empty_dir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#empty_dir)
+ * [::hash_dir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#hash_dir)
  * [::leadingslash()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#leadingslash)
+ * [::mkdir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#mkdir)
  * [::path()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#path)
  * [::readfile_chunked()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#readfile_chunked)
  * [::redirect()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#redirect)
  * [::rmdir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#rmdir)
+ * [::scandir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#scandir)
  * [::trailingslash()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#trailingslash)
  * [::unixslash()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#unixslash)
  * [::unleadingslash()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#unleadingslash)
