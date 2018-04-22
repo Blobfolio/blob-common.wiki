@@ -235,6 +235,37 @@ If passing by value the rounded value is returned as a float, otherwise `TRUE`.
 
 
 
+## fraction()
+
+Convert a decimal to a fraction, e.g. `0.5` becomes `"1/2"`.
+
+#### Versions
+
+ * By Value
+ * By Reference
+
+#### Arguments
+| Type | Description | Notes | Default |
+| ---- | ---- | ---- | ---- |
+| `mixed` | Number(s). | If an array is passed, each value will be processed recursively. | |
+| *`float`* | Tolerance. | Limit how deep calculations run since decimals can go on forever. Haha. | `0.0001` |
+
+#### Returns
+
+Returns a string representation of the fraction by value, or `TRUE` by reference.
+
+#### Example
+
+```php
+echo \blobfolio\common\format::fraction(0.5); // 1/2
+echo \blobfolio\common\format::fraction(-0.5); // -1/2
+echo \blobfolio\common\format::fraction(5); // 5
+echo \blobfolio\common\format::fraction(0.33); // 33/100
+echo \blobfolio\common\format::fraction(0.33, 0.1); // 1/3
+```
+
+
+
 ## inflect()
 
 Choose between a singular and plural string given a numerical value. `printf()` formatting is supported.
