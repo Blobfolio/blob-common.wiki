@@ -6,6 +6,22 @@ Why are filesystems such a bitch? Haha. This class contains functions to help wi
 
 
 
+## copy()
+
+Recursively copy files and/or directories, attempting to preserve file permissions too.
+
+#### Arguments
+| Type | Description |
+| ---- | ---- |
+| `string` | Source path. |
+| `string` | Destination path. |
+
+#### Returns
+
+Returns `TRUE` if the last copy operation succeeded, `FALSE` otherwise.
+
+
+
 ## data_uri()
 
 Return a file as a Data-URI for, e.g., embedding in HTML.
@@ -42,6 +58,25 @@ Returns `TRUE` if the directory is empty, `FALSE` if it isn't or if the path was
 
 
 
+## hash_dir()
+
+This function will recursively hash all files within a directory, and return a hash of that result. This can be used to e.g. detect deep content changes.
+
+Note: The file hashing component can be resource-intensive. Be careful combining a heavy algorithm with a large directory.
+
+#### Arguments
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| `string` | Directory path. ||
+| `string` | Algorithm to use for the final result. | `MD5` |
+| `string` | Algorithm to use for individual files. | Same as result. |
+
+#### Returns
+
+If either the directory or result hashing algorithm are invalid, `FALSE` is returned. If a directory is empty, a hash of the string `"empty"` is returned. Otherwise a hash of all file hashes is returned.
+
+
+
 ## leadingslash()
 
 Ensure the path has a leading `"/"`.
@@ -69,6 +104,22 @@ $foo = \blobfolio\common\file::leadingslash('hello'); // /hello
 // By reference.
 \blobfolio\common\ref\file::leadingslash($foo);
 ```
+
+
+
+## mkdir()
+
+Recursively make a directory. While the native PHP `mkdir()` function has a recursive option, for some reason it does not consistently apply the desired permissions to all new nested directories.
+
+#### Arguments
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| `string` | Directory path. ||
+| `mixed` | Octal permissions like `0755`. | If not specified, the class' base directory permissions will be used. |
+
+#### Returns
+
+Returns `TRUE` if the directories were created (or already existed), otherwise `FALSE`.
 
 
 
@@ -147,6 +198,23 @@ Recursively remove a directory.
 #### Returns
 
 Returns `TRUE` if the directory was removed, `FALSE` if there was any sort of problem.
+
+
+
+## scandir()
+
+Recursively build a list of directories and/or files under a given path.
+
+#### Arguments
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| `string` | Directory path. ||
+| `bool` | Include files. | `TRUE` |
+| `bool` | Include directories. | `TRUE` |
+
+#### Returns
+
+This method always returns an array.
 
 
 
