@@ -1,4 +1,4 @@
-This class contains DOM-traversal helpers. This is largely focused around making certain \DOMDocument and \DOMXPath tasks easier, but some functionality is independent of those extensions.
+This class contains DOM-traversal helpers. This is largely focused around making certain `\DOMDocument` and `\DOMXPath` tasks easier, but some functionality is independent of those extensions.
 
 **Use:**  
 `blobfolio\common\dom`
