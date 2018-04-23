@@ -40,6 +40,7 @@
 
 **Formatting**
 
+ * [::array_flatten()](https://github.com/Blobfolio/blob-common/wiki/Formatting#array_flatten)
  * [::array_to_indexed()](https://github.com/Blobfolio/blob-common/wiki/Formatting#array_to_indexed)
  * [::ceil()](https://github.com/Blobfolio/blob-common/wiki/Formatting#ceil)
  * [::cidr_to_range()](https://github.com/Blobfolio/blob-common/wiki/Formatting#cidr_to_range)
