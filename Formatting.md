@@ -6,6 +6,33 @@ This class contains functions to help (re)format data.
 
 
 
+## array_flatten()
+
+Push all values in a multi-dimensional array into a sequential, single-dimensional array.
+
+#### Versions
+
+ * By Value
+ * By Reference
+
+#### Arguments
+| Type | Description |
+| ---- | ---- |
+| `array` | Array. |
+
+#### Returns
+
+If passing by value a new array is returned, otherwise `TRUE`.
+
+#### Example
+
+```php
+$arr = array(1, array(2, array(3)));
+\blobfolio\common\ref\format::array_flatten($arr); // [1, 2, 3]
+```
+
+
+
 ## array_to_indexed()
 
 Rebuild a key=>value array so that each value is an array containing the original key and value. This can be helpful if exporting associative array data to Javascript, for example.
