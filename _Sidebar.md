@@ -1,3 +1,9 @@
+**CLI**
+
+ * [::colorize()](https://github.com/Blobfolio/blob-common/wiki/cli#colorize)
+ * [::is_cli()](https://github.com/Blobfolio/blob-common/wiki/cli#is_cli)
+ * [::is_root()](https://github.com/Blobfolio/blob-common/wiki/cli#is_root)
+
 **Constants**
 
  * [::BLANK_IMAGE](https://github.com/Blobfolio/blob-common/wiki/Constants#blank_image)
