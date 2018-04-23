@@ -1,5 +1,10 @@
 Several classes can be found within the `\blobfolio\common` namespace. Each class represents a (hopefully) logical grouping by functionality. Some functions are available in both by-value and by-reference versions. In such cases, the namespace `\blobfolio\common\ref` is used instead.
 
+## [CLI](https://github.com/Blobfolio/blob-common/wiki/Constants)
+`\blobfolio\common\cli`  
+
+This class contains a few helpers for scripts running in a CLI context.
+
 ## [Constants](https://github.com/Blobfolio/blob-common/wiki/Constants)
 `\blobfolio\common\constants`  
 
