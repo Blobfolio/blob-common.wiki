@@ -211,6 +211,7 @@ Recursively build a list of directories and/or files under a given path. Unlike 
 | `string` | Directory path. ||
 | `bool` | Include files. | `TRUE` |
 | `bool` | Include directories. | `TRUE` |
+| `int` | Max depth. | `-1` (infinite) |
 
 #### Returns
 
