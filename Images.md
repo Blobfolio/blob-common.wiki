@@ -118,7 +118,7 @@ Note: This wrapper does *not* use or populate the optional `&$imageinfo` argumen
 
 #### Arguments
 | Type | Description | Notes |
-| ---- | ---- | ---- | ---- |
+| ---- | ---- | ---- |
 | `string` | File path. | This must be an image. |
 
 #### Returns
