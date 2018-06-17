@@ -22,6 +22,26 @@ Returns `TRUE` if the last copy operation succeeded, `FALSE` otherwise.
 
 
 
+## csv_headers()
+
+This method can be used to return a simple column map for CSV headers. By default it will return an array containing all headers and their positions, but if provided an array of specific headers, only those will be returned.
+
+#### Arguments
+
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| `string` | CSV file path. | |
+| `array` | Header(s) to find. See below for more information. | All columns. |
+| `string` | Delimiter. | `","` |
+
+#### Returns
+
+If successful, an associative array is returned using the header values as keys, column positions as values. `FALSE` is returned on failure.
+
+If an array containing specific headers is passed, only those values are returned. These headers may be specified as either a simple array (e.g. `["one", "two"]`) or an associative array keyed with nicer labels (e.g. `["email"=>"some_stupid_long_header"]`). In cases of the latter, the nice key (`"email"`) will be used for the return value rather than the true cell value.
+
+
+
 ## data_uri()
 
 Return a file as a Data-URI for, e.g., embedding in HTML.
@@ -40,6 +60,24 @@ Returns a Data-URI string on success or `FALSE` if the file could not be opened.
 ```html
 <img src="<?=\blobfolio\common\file::data_uri('/path/to/world.jpg')?>" />
 ```
+
+
+
+## dirsize()
+
+Recursively count up all the bytes of all the files under a given directory.
+
+Be careful pointing this at very large directories; the number of operations can quickly add up. :)
+
+#### Arguments
+
+| Type | Description |
+| ---- | ---- |
+| `string` | Directory path. |
+
+#### Returns
+
+This function always returns an integer representing the cumulative byte size. If a directory is invalid or empty, `0` is returned.
 
 
 
@@ -104,6 +142,23 @@ $foo = \blobfolio\common\file::leadingslash('hello'); // /hello
 // By reference.
 \blobfolio\common\ref\file::leadingslash($foo);
 ```
+
+
+
+## line_count()
+
+Count the number of lines in a text file.
+
+#### Arguments
+
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| `string` | File path. | |
+| `bool` | Ignore empty lines or lines consisting only of whitespace. | `TRUE` |
+
+#### Returns
+
+This method returns an integer representing the number of lines. If a file is invalid or empty, `0` is returned.
 
 
 
