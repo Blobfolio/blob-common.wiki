@@ -28,10 +28,13 @@
 **Files and Paths**
 
  * [::copy()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#copy)
+ * [::csv_headers()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#csv_headers)
  * [::data_uri()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#data_uri)
+ * [::dirsize()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#dirsize)
  * [::empty_dir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#empty_dir)
  * [::hash_dir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#hash_dir)
  * [::leadingslash()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#leadingslash)
+ * [::line_count()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#line_count)
  * [::mkdir()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#mkdir)
  * [::path()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#path)
  * [::readfile_chunked()](https://github.com/Blobfolio/blob-common/wiki/Files-and-Paths#readfile_chunked)
