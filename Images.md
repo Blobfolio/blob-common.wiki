@@ -94,7 +94,9 @@ $args = array(
 
 ## has_webp()
 
-Determine whether the system is able to generate WebP images using the `cwebp` binaries. This is not definitive, but provides a good early test for support.
+Determine whether the system is able to generate WebP images using the `cwebp` binaries and/or native `GD` functions. This is not definitive, but provides a good early test for support.
+
+Note: you do not usually need to call this method directly.
 
 #### Arguments
 | Type | Description | Default |
@@ -105,6 +107,44 @@ Determine whether the system is able to generate WebP images using the `cwebp` b
 #### Returns
 
 Returns `FALSE` if either binary is missing or unreadable, otherwise `TRUE`.
+
+
+
+## getimagesize()
+
+This works very similarly to the native PHP function [getimagesize()](https://secure.php.net/manual/en/function.getimagesize.php), except it will also return dimension and type information for SVG and WebP images. Support for other weird formats will likely be added in the future.
+
+Note: This wrapper does *not* use or populate the optional `&$imageinfo` argument. It only focuses on sizing.
+
+#### Arguments
+| Type | Description | Notes |
+| ---- | ---- | ---- | ---- |
+| `string` | File path. | This must be an image. |
+
+#### Returns
+
+Returns an array containing dimension and type information for the image or `FALSE` on error. The array formatting is a little obscure, but matches that of the normal `getimagesize()`.
+
+Note: there is no `IMAGETYPE_SVG` constant, so if an SVG is passed, its type is returned as `-1`.
+
+#### Example
+
+The precise data returned varies by environment and format, but positive results should always contain keys `0`-`3`, and almost always `mime`.
+
+```php
+$info = \blobfolio\common\image::getimagesize('file.jpg');
+/*
+array(
+    [0] => 3000                      // Width.
+    [1] => 750                       // Height.
+    [2] => 2                         // IMAGETYPE_X constant (int).
+    [3] => width="3000" height="750" // Width and height as an attribute string.
+    [bits] => 8
+    [channels] => 3
+    [mime] => image/jpeg             // The file's MIME type.
+)
+*/
+```
 
 
 
@@ -137,7 +177,9 @@ array(
 
 ## to_webp()
 
-Generate a WebP from a JPEG, PNG, or GIF source. This requires `cwebp` and `gif2webp` binaries be installed server-side and accessible to PHP. `proc_open()` and its family of functions must also be enabled.
+Generate a WebP from a JPEG, PNG, or GIF source.
+
+For performance and quality reasons, it is recommended you install native `cwebp` and `gif2webp` binaries on your server and make them accessible to PHP. But if that can't happen, `GD` will be used as a fallback (if present).
 
 #### Arguments
 | Type | Description | Notes | Default |
