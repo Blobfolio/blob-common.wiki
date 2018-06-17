@@ -608,7 +608,9 @@ $foo = \blobfolio\common\format::number_to_ip(846467758); // 50.116.18.174
 
 ## phone()
 
-Format and verify a phone number using international formatting. This uses [blob-phone](https://github.com/Blobfolio/blob-phone) for extra-strength goodness.
+Format and verify a phone number using international formatting.
+
+Note: This requires [blob-phone](https://github.com/Blobfolio/blob-phone) to be useful. Without it, you'll just get a string back stripped of non-numeric characters.
 
 #### Versions
 
