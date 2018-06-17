@@ -103,6 +103,7 @@
 **Images**
 
  * [::clean_svg()](https://github.com/Blobfolio/blob-common/wiki/Images#clean_svg)
+ * [::getimagesize()](https://github.com/Blobfolio/blob-common/wiki/Images#getimagesize)
  * [::has_webp()](https://github.com/Blobfolio/blob-common/wiki/Images#has_webp)
  * [::svg_dimensions()](https://github.com/Blobfolio/blob-common/wiki/Images#svg_dimensions)
  * [::to_webp()](https://github.com/Blobfolio/blob-common/wiki/Images#to_webp)
