@@ -62,6 +62,7 @@
  * [::ip_to_subnet()](https://github.com/Blobfolio/blob-common/wiki/Formatting#ip_to_subnet)
  * [::json()](https://github.com/Blobfolio/blob-common/wiki/Formatting#json)
  * [::json_decode()](https://github.com/Blobfolio/blob-common/wiki/Formatting#json_decode)
+ * [::json_encode()](https://github.com/Blobfolio/blob-common/wiki/Formatting#json_encode)
  * [::links()](https://github.com/Blobfolio/blob-common/wiki/Formatting#links)
  * [::list_to_array()](https://github.com/Blobfolio/blob-common/wiki/Formatting#list_to_array)
  * [::money()](https://github.com/Blobfolio/blob-common/wiki/Formatting#money)
