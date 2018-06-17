@@ -147,7 +147,7 @@ $foo = \blobfolio\common\file::leadingslash('hello'); // /hello
 
 ## line_count()
 
-Count the number of lines in a text file.
+Count the number of lines in a text file as efficiently as possible.
 
 #### Arguments
 
