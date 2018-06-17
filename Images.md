@@ -92,24 +92,6 @@ $args = array(
 
 
 
-## has_webp()
-
-Determine whether the system is able to generate WebP images using the `cwebp` binaries and/or native `GD` functions. This is not definitive, but provides a good early test for support.
-
-Note: you do not usually need to call this method directly.
-
-#### Arguments
-| Type | Description | Default |
-| ---- | ---- | ---- |
-| *`string`* | Path to `cwebp`. | `"/usr/bin/cwebp"` |
-| *`string`* | Path to `gif2webp` | `"/usr/bin/gif2webp"` |
-
-#### Returns
-
-Returns `FALSE` if either binary is missing or unreadable, otherwise `TRUE`.
-
-
-
 ## getimagesize()
 
 This works very similarly to the native PHP function [getimagesize()](https://secure.php.net/manual/en/function.getimagesize.php), except it will also return dimension and type information for SVG and WebP images. Support for other weird formats will likely be added in the future.
@@ -145,6 +127,24 @@ array(
 )
 */
 ```
+
+
+
+## has_webp()
+
+Determine whether the system is able to generate WebP images using the `cwebp` binaries and/or native `GD` functions. This is not definitive, but provides a good early test for support.
+
+Note: you do not usually need to call this method directly.
+
+#### Arguments
+| Type | Description | Default |
+| ---- | ---- | ---- |
+| *`string`* | Path to `cwebp`. | `"/usr/bin/cwebp"` |
+| *`string`* | Path to `gif2webp` | `"/usr/bin/gif2webp"` |
+
+#### Returns
+
+Returns `FALSE` if either binary is missing or unreadable, otherwise `TRUE`.
 
 
 
