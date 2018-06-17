@@ -419,6 +419,28 @@ If passed by value, returns the decoded data, otherwise `TRUE`/`FALSE`.
 
 
 
+## json_encode()
+
+This is a simple wrapper for the native [json_encode()](https://secure.php.net/manual/en/function.json-encode.php). It will first try to run `json_encode()` on the data as-is, but if that fails, it will employ a few workarounds and try again.
+
+#### Versions
+
+ * By Value
+ * By Reference
+
+#### Arguments
+| Type | Description | Default.
+| ---- | ---- | ---- |
+| `mixed` | Data. | |
+| `int` | Flags, if any. | `0` |
+| `int` | Depth in bytes. | `512` |
+
+#### Returns
+
+If passing by value, the encoded result is returned, otherwise `TRUE`. As with the regular `json_encode`, failures are `NULL`.
+
+
+
 ## links()
 
 Convert plain-text URLs, domains, email addresses, and telephone numbers into clickable (HTML) links.
